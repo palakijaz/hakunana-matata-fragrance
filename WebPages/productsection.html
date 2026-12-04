@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakuna Matata Perfume Collection</title>
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/productsection.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="theme.js" defer></script>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header id="site-header" class="site-header">
+        <nav id="main-navigation" class="site-navigation glass-bar" aria-label="Main navigation">
+            <a id="brand" class="site-navigation__brand" href="home.html#home" aria-label="Hakuna Matata home">
+                <img id="brand-logo" class="site-navigation__logo" src="images/logo_o.png" alt="">
+                <span id="brand-name" class="site-navigation__brand-name">Hakuna Matata</span>
+                <span id="brand-tagline" class="site-navigation__tagline">Perfume Collection</span>
+            </a>
+
+            <ul id="primary-links" class="site-navigation__links">
+                <li><a class="site-navigation__link glass-target" href="home.html#home">Home</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">Product</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">New Arrival</a></li>
+                <li><a class="site-navigation__link glass-target" href="#footer-contact">Contact</a></li>
+            </ul>
+
+            <ul id="customer-links" class="site-navigation__actions" aria-label="Customer links">
+                <li><button type="button" class="site-navigation__action site-navigation__theme-toggle glass-target theme-toggle" aria-label="Switch to burgundy and blush theme" aria-pressed="false" title="Change color theme">Color theme</button></li>
+                <li><a id="wishlist-link" class="site-navigation__action glass-target" href="wishlist.html" aria-label="Wishlist">Wishlist</a></li>
+                <li><a id="account-link" class="site-navigation__action glass-target" href="#" aria-label="My account"><img class="site-navigation__account-icon" src="images/person-icon.png" alt="">My Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section>
+        <p>EXPLORE OUR FRAGRANCES</p>
+
+        <h1>Crafted for<br>Every Moment</h1>
+
+        <p>
+            Discover a wide range of luxury perfumes,
+            <br>
+            carefully crafted to express your unique essence.
+        </p>
+
+        <!-- ADD HERO PERFUME IMAGE HERE -->
+        <img src="images/bannern.png" alt="Luxury Perfume">
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <main>
+
+        <div>
+            <p>Home &gt; Products</p>
+            <h1>Products</h1>
+        </div>
+
+        <!-- PRODUCT FILTERS -->
+        <aside>
+            <h3>CATEGORIES</h3>
+
+            <ul>
+                <li><a href="#">All Fragrances</a> - 48</li>
+                <li><a href="#">For Her</a> - 18</li>
+                <li><a href="#">For Him</a> - 16</li>
+                <li><a href="#">Unisex</a> - 10</li>
+                <li><a href="#">Gift Sets</a> - 4</li>
+            </ul>
+
+            <hr>
+
+            <h3>PRICE RANGE</h3>
+
+            <input type="range" min="2000" max="15000">
+
+            <p>PKR 2,000 — PKR 15,000</p>
+
+            <hr>
+
+            <h3>SIZE</h3>
+
+            <button>30ml</button>
+            <button>50ml</button>
+            <button>100ml</button>
+
+            <br><br>
+
+            <button>Clear Filters</button>
+        </aside>
+
+        <!-- PRODUCT LIST -->
+        <section>
+
+            <p>Showing 1–12 of 48 products</p>
+
+            <label for="sort">Sort by:</label>
+
+            <select id="sort">
+                <option>Most Popular</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest Arrivals</option>
+            </select>
+
+            <!-- PRODUCT 1 -->
+            <article>
+                <!-- ADD GOLDEN AURA PRODUCT IMAGE HERE -->
+                <a href="productinfo.html"><img src="images/Golden Auraa.png" alt="Golden Aura Perfume"></a>
+
+                <p>BEST SELLER</p>
+                <button class="product-favorite" type="button" aria-label="Add Golden Aura to wishlist">♡</button>
+
+                <h3><a href="productinfo.html">Golden Aura</a></h3>
+                <p>Eau De Parfum</p>
+                <h3>PKR 8,500</h3>
+
+                <button class="product-add-to-cart" type="button">
+                    Add to Cart
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </button>
+            </article>
+
+            <!-- PRODUCT 2 -->
+            <article>
+                <!-- ADD VELVET OUD PRODUCT IMAGE HERE -->
+                <a href="productinfo.html"><img src="images/velvet oud.png" alt="Velvet Oud Perfume"></a>
+
+                <button class="product-favorite" type="button" aria-label="Add Velvet Oud to wishlist">♡</button>
+
+                <h3><a href="productinfo.html">Velvet Oud</a></h3>
+                <p>Eau De Parfum</p>
+                <h3>PKR 9,200</h3>
+
+                <button class="product-add-to-cart" type="button">
+                    Add to Cart
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </button>
+            </article>
+
+            <!-- PRODUCT 3 -->
+            <article>
+                <!-- ADD LUMIERE PRODUCT IMAGE HERE -->
+                <a href="productinfo.html"><img src="images/lumiere.png" alt="Lumiere Perfume"></a>
+
+                <button class="product-favorite" type="button" aria-label="Add Lumière to wishlist">♡</button>
+
+                <h3><a href="productinfo.html">Lumière</a></h3>
+                <p>Eau De Parfum</p>
+                <h3>PKR 7,800</h3>
+
+                <button class="product-add-to-cart" type="button">
+                    Add to Cart
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </button>
+            </article>
+
+            <!-- PRODUCT 4 -->
+            <article>
+                <!-- ADD ROYAL ESSENCE PRODUCT IMAGE HERE -->
+                <a href="productinfo.html"><img src="images/royal.png" alt="Royal Essence Perfume"></a>
+
+                <button class="product-favorite" type="button" aria-label="Add Royal Essence to wishlist">♡</button>
+
+                <h3><a href="productinfo.html">Royal Essence</a></h3>
+                <p>Eau De Parfum</p>
+                <h3>PKR 10,500</h3>
+
+                <button class="product-add-to-cart" type="button">
+                    Add to Cart
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </button>
+            </article>
+
+            <!-- PRODUCT 5 -->
+            <article>
+                <!-- ADD BLEU INTENSE PRODUCT IMAGE HERE -->
+                <a href="productinfo.html"><img src="images/bleu.png" alt="Bleu Intense Perfume"></a>
+
+                <button class="product-favorite" type="button" aria-label="Add Bleu Intense to wishlist">♡</button>
+
+                <h3><a href="productinfo.html">Bleu Intense</a></h3>
+                <p>Eau De Parfum</p>
+                <h3>PKR 9,800</h3>
+
+                <button class="product-add-to-cart" type="button">
+                    Add to Cart
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </button>
+            </article>
+
+            <!-- PRODUCT 6 -->
+            <article>
+                <!-- ADD ROSE QUARTZ PRODUCT IMAGE HERE -->
+                <a href="productinfo.html"><img src="images/rose.png" alt="Rose Quartz Perfume"></a>
+
+                <button class="product-favorite" type="button" aria-label="Add Rose Quartz to wishlist">♡</button>
+
+                <h3><a href="productinfo.html">Rose Quartz</a></h3>
+                <p>Eau De Parfum</p>
+                <h3>PKR 8,000</h3>
+
+                <button class="product-add-to-cart" type="button">
+                    Add to Cart
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+                </button>
+            </article>
+
+        </section>
+
+        <!-- PAGINATION -->
+        <div>
+            <button>&lt;</button>
+            <button>1</button>
+            <button>2</button>
+            <button>&gt;</button>
+        </div>
+
+    </main>
+
+    <!-- PERFUME QUIZ SECTION -->
+    <section id="scent-quiz">
+        <img src="images/new_arrivals.jpg" alt="New fragrance arrivals">
+
+        <p>CAN'T FIND YOUR SCENT?</p>
+
+        <h2>
+            Take our quiz and discover the
+            <br>
+            scent that suits your personality.
+        </h2>
+
+        <button type="button" onclick="window.location.href='quiz.html'">TAKE THE QUIZ →</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="site-footer">
+
+        <div>
+            <h2>HM</h2>
+            <h2>HAKUNA MATATA</h2>
+            <p>PERFUME COLLECTION</p>
+
+            <p>
+                Crafting memorable fragrances
+                that define elegance, luxury and
+                your unique personality.
+            </p>
+        </div>
+
+        <div>
+            <h3>QUICK LINKS</h3>
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="productsection.html">Product</a></li>
+                <li><a href="productsection.html">New Arrival</a></li>
+                <li><a href="#footer-contact">Contact Us</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+
+        <div id="footer-contact">
+            <h3>CUSTOMER SERVICE</h3>
+
+            <ul>
+                <li><a href="#">My Account</a></li>
+                <li><a href="#">Order Tracking</a></li>
+                <li><a href="#">Shipping & Delivery</a></li>
+                <li><a href="#">Returns & Refunds</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>CONTACT US</h3>
+
+            <p>Phone: +92 300 1234567</p>
+            <p>Email: hello@hakunamatata.com</p>
+            <p>Location: Lahore, Pakistan</p>
+        </div>
+
+        <hr>
+
+        <p>
+            © 2025 Hakuna Matata Perfume Collection.
+            All Rights Reserved.
+        </p>
+
+        <p>VISA | Mastercard | Easypaisa | JazzCash</p>
+
+    </footer>
+    <a class="floating-cart-link" href="cart.html" aria-label="Open shopping cart" title="Shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+            <circle cx="10" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+        <span class="floating-cart-link__label">Shopping cart</span>
+    </a>
+
+</body>
+</html>

@@ -1,0 +1,473 @@
+:root[data-theme="burgundy"] {
+    color-scheme: light;
+    --color-ink: #3b1c29;
+    --color-muted: #806d73;
+    --color-gold: #9a5267;
+    --color-gold-dark: #68283f;
+    --color-cream: #f8f0f2;
+    --color-sand: #f0dfe3;
+    --color-line: #e4cdd3;
+    --product-ink: #3b1c29;
+    --product-muted: #806d73;
+    --product-gold: #9a5267;
+    --product-gold-dark: #68283f;
+    --product-cream: #f8f0f2;
+    --product-sand: #f0dfe3;
+    --product-line: #e4cdd3;
+    --theme-page: #f8f0f2;
+    --theme-surface: #fffafb;
+    --theme-surface-soft: #f4e7ea;
+    --theme-blush: #d8adb7;
+    --theme-burgundy: #64243a;
+    --theme-burgundy-deep: #48192b;
+    --theme-text: #3b1c29;
+    --theme-muted-text: #806d73;
+    --theme-border: #e4cdd3;
+    --theme-button-text: #fff8f9;
+}
+
+:root[data-theme="burgundy"] body {
+    background-color: var(--theme-page);
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .site-navigation {
+    border-color: rgba(255, 242, 245, 0.88);
+    background: linear-gradient(135deg, rgba(255, 250, 251, 0.76), rgba(240, 223, 227, 0.66) 52%, rgba(255, 250, 251, 0.76));
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .site-navigation__link:hover,
+:root[data-theme="burgundy"] .site-navigation__action:hover {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] .site-navigation__theme-toggle::before {
+    background: linear-gradient(135deg, #64243a 0 50%, #d8adb7 50%);
+}
+
+:root[data-theme="burgundy"] .site-navigation__theme-toggle:hover {
+    background: rgba(216, 173, 183, 0.36);
+}
+
+:root[data-theme="burgundy"] .theme-toggle:focus-visible {
+    outline: 2px solid var(--theme-burgundy);
+    outline-offset: 3px;
+}
+
+:root[data-theme="burgundy"] .floating-cart-link {
+    border-color: rgba(255, 248, 249, 0.9);
+    background: linear-gradient(135deg, #d8adb7, #64243a);
+    color: #fff8f9;
+}
+
+:root[data-theme="burgundy"] #home {
+    background-color: #e9cfd5;
+}
+
+:root[data-theme="burgundy"] #home::after {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(248, 240, 242, 0.3), rgba(100, 36, 58, 0.08) 70%, transparent);
+    content: "";
+    pointer-events: none;
+}
+
+:root[data-theme="burgundy"] #hero-copy {
+    z-index: 2;
+}
+
+:root[data-theme="burgundy"] #hero-eyebrow,
+:root[data-theme="burgundy"] #categories-header > p,
+:root[data-theme="burgundy"] #best-sellers-header > p,
+:root[data-theme="burgundy"] #new-arrivals-copy > p:first-child,
+:root[data-theme="burgundy"] #testimonials-header > p,
+:root[data-theme="burgundy"] #product-category,
+:root[data-theme="burgundy"] #fragrance-notes h2,
+:root[data-theme="burgundy"] #footer-bottom,
+:root[data-theme="burgundy"] #payment-methods {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] #service-benefits,
+:root[data-theme="burgundy"] .product-card,
+:root[data-theme="burgundy"] #newsletter,
+:root[data-theme="burgundy"] #testimonial-list figure {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface);
+}
+
+:root[data-theme="burgundy"] #category-list article,
+:root[data-theme="burgundy"] .product-card > a:first-child {
+    background-color: var(--theme-surface-soft);
+}
+
+:root[data-theme="burgundy"] #category-list article::after {
+    background: linear-gradient(90deg, transparent 30%, rgba(248, 240, 242, 0.76) 56%, rgba(248, 240, 242, 0.96) 100%);
+}
+
+:root[data-theme="burgundy"] #category-list article > a,
+:root[data-theme="burgundy"] #site-footer a:hover,
+:root[data-theme="burgundy"] #product-list .product-details button:last-of-type {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] body > section:first-of-type {
+    background: linear-gradient(110deg, #64243a, #d8adb7, #f8f0f2);
+}
+
+:root[data-theme="burgundy"] body > section:first-of-type::before {
+    background: linear-gradient(90deg, rgba(248, 240, 242, 0.84), rgba(216, 173, 183, 0.32) 48%, transparent 78%);
+}
+
+:root[data-theme="burgundy"] aside,
+:root[data-theme="burgundy"] article {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface);
+}
+
+:root[data-theme="burgundy"] aside li:first-child,
+:root[data-theme="burgundy"] aside button:last-child {
+    background-color: var(--theme-surface-soft);
+}
+
+:root[data-theme="burgundy"] aside hr,
+:root[data-theme="burgundy"] footer hr {
+    border-color: var(--theme-border);
+}
+
+:root[data-theme="burgundy"] body > section:nth-of-type(2) {
+    border: 1px solid var(--theme-border);
+    background: linear-gradient(100deg, #f0dfe3, #fffafb);
+}
+
+:root[data-theme="burgundy"] body > section:nth-of-type(2) p {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] body > section:nth-of-type(2) button {
+    border: 0;
+    background: linear-gradient(110deg, var(--theme-burgundy), #9a5267);
+    color: var(--theme-button-text);
+}
+
+:root[data-theme="burgundy"] body > footer {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface);
+}
+
+:root[data-theme="burgundy"] #product-thumbnails button,
+:root[data-theme="burgundy"] #product-quantity,
+:root[data-theme="burgundy"] #size-options label,
+:root[data-theme="burgundy"] #shopping-assurances,
+:root[data-theme="burgundy"] #fragrance-notes,
+:root[data-theme="burgundy"] #brand-story,
+:root[data-theme="burgundy"] .recommended-product {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface);
+}
+
+:root[data-theme="burgundy"] #scent-quiz {
+    border-color: var(--theme-border);
+    background: linear-gradient(110deg, #f0dfe3, #fffafb);
+}
+
+:root[data-theme="burgundy"] #scent-quiz::before {
+    background: linear-gradient(90deg, rgba(248, 240, 242, 0.96) 0%, rgba(248, 240, 242, 0.82) 42%, rgba(248, 240, 242, 0.14) 84%);
+}
+
+:root[data-theme="burgundy"] #add-to-wishlist {
+    border-color: var(--theme-border) !important;
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] #new-arrivals {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface-soft);
+}
+
+:root[data-theme="burgundy"] #new-arrivals::before {
+    background: linear-gradient(90deg, rgba(248, 240, 242, 0.94) 0%, rgba(248, 240, 242, 0.76) 30%, rgba(248, 240, 242, 0.14) 68%, transparent 100%);
+}
+
+:root[data-theme="burgundy"] #newsletter-email {
+    border-color: var(--theme-border);
+    background: var(--theme-surface);
+}
+
+:root[data-theme="burgundy"] #site-footer,
+:root[data-theme="burgundy"] #footer-bottom {
+    border-color: var(--theme-border);
+}
+
+:root[data-theme="burgundy"] #shop-now-link,
+:root[data-theme="burgundy"] #explore-arrivals-link,
+:root[data-theme="burgundy"] #newsletter-submit,
+:root[data-theme="burgundy"] .product-details button:first-of-type,
+:root[data-theme="burgundy"] article .product-add-to-cart,
+:root[data-theme="burgundy"] #product-actions #add-to-cart,
+:root[data-theme="burgundy"] .recommended-product button:last-child,
+:root[data-theme="burgundy"] #scent-quiz > a,
+:root[data-theme="burgundy"] .btn-gold,
+:root[data-theme="burgundy"] .primary-button {
+    border-color: var(--theme-burgundy);
+    background: linear-gradient(110deg, var(--theme-burgundy), #9a5267);
+    color: var(--theme-button-text);
+}
+
+:root[data-theme="burgundy"] .page-banner {
+    border-color: var(--theme-border);
+    background: linear-gradient(90deg, #f8f0f2 52%, rgba(248, 240, 242, 0.4) 100%), url("../images/banner.jpg") right center/cover no-repeat;
+}
+
+:root[data-theme="burgundy"] .cart-items-panel,
+:root[data-theme="burgundy"] .summary-panel,
+:root[data-theme="burgundy"] .checkout-form-panel,
+:root[data-theme="burgundy"] .action-bar,
+:root[data-theme="burgundy"] .wish-card,
+:root[data-theme="burgundy"] .trust-strip,
+:root[data-theme="burgundy"] .site-footer,
+:root[data-theme="burgundy"] .receipt-card,
+:root[data-theme="burgundy"] .modal-box {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface);
+}
+
+:root[data-theme="burgundy"] .form-group input,
+:root[data-theme="burgundy"] .form-group select,
+:root[data-theme="burgundy"] .form-group textarea,
+:root[data-theme="burgundy"] .pay-card,
+:root[data-theme="burgundy"] .meta-box,
+:root[data-theme="burgundy"] .receipt-table th,
+:root[data-theme="burgundy"] .receipt-note {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface-soft);
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .pay-option input:checked + .pay-card {
+    border-color: var(--theme-burgundy);
+    background-color: var(--theme-surface);
+    box-shadow: 0 4px 12px rgba(100, 36, 58, 0.14);
+}
+
+:root[data-theme="burgundy"] .form-group label,
+:root[data-theme="burgundy"] .panel-header h2,
+:root[data-theme="burgundy"] .summary-panel h2,
+:root[data-theme="burgundy"] .pay-card strong,
+:root[data-theme="burgundy"] .meta-box strong,
+:root[data-theme="burgundy"] .info-block p strong,
+:root[data-theme="burgundy"] .receipt-table td strong,
+:root[data-theme="burgundy"] .grand-total {
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .back-link,
+:root[data-theme="burgundy"] .pay-card i,
+:root[data-theme="burgundy"] .info-block h3,
+:root[data-theme="burgundy"] .receipt-tag,
+:root[data-theme="burgundy"] .receipt-note i {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] .receipt-table td,
+:root[data-theme="burgundy"] .meta-grid,
+:root[data-theme="burgundy"] .info-grid {
+    border-color: var(--theme-border);
+}
+
+:root[data-theme="burgundy"] .receipt-top,
+:root[data-theme="burgundy"] .receipt-actions {
+    border-color: var(--theme-blush);
+}
+
+:root[data-theme="burgundy"] .check-badge {
+    background: linear-gradient(135deg, var(--theme-blush), var(--theme-burgundy));
+    color: var(--theme-button-text);
+}
+
+:root[data-theme="burgundy"] .btn-gold,
+:root[data-theme="burgundy"] .btn-outline {
+    border-color: var(--theme-burgundy);
+    background: linear-gradient(110deg, var(--theme-burgundy), #9a5267);
+    color: var(--theme-button-text);
+}
+
+:root[data-theme="burgundy"] .btn-outline:hover,
+:root[data-theme="burgundy"] .btn-gold:hover {
+    background: var(--theme-burgundy-deep);
+}
+
+:root[data-theme="burgundy"] .status-confirmed,
+:root[data-theme="burgundy"] .free-text {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] .btn-outline,
+:root[data-theme="burgundy"] .footer-payments span,
+:root[data-theme="burgundy"] .share-link-box {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface-soft);
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .trust-icon,
+:root[data-theme="burgundy"] .img-box {
+    background-color: var(--theme-surface-soft);
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] .footer-brand p,
+:root[data-theme="burgundy"] .footer-col a,
+:root[data-theme="burgundy"] .footer-col span,
+:root[data-theme="burgundy"] .footer-bottom,
+:root[data-theme="burgundy"] .wish-sub,
+:root[data-theme="burgundy"] .modal-box p,
+:root[data-theme="burgundy"] .breadcrumb {
+    color: var(--theme-muted-text);
+}
+
+:root[data-theme="burgundy"] .cart-page .page-banner .breadcrumb,
+:root[data-theme="burgundy"] .wishlist-page .page-banner .breadcrumb {
+    color: #fff;
+}
+
+:root[data-theme="burgundy"] .cart-page .page-banner p,
+:root[data-theme="burgundy"] .wishlist-page .page-banner p {
+    color: #fff;
+}
+
+:root[data-theme="burgundy"] body.quiz-page {
+    --quiz-page: #f8f0f2;
+    --quiz-surface: #fffafb;
+    --quiz-text: #3b1c29;
+    --quiz-muted: #806d73;
+    --quiz-accent: #64243a;
+    --quiz-border: #e4cdd3;
+    background:
+        radial-gradient(ellipse at 50% 45%, rgba(255, 250, 251, 0.9), transparent 56%),
+        linear-gradient(135deg, #f0dfe3, var(--quiz-page) 60%, #e9cfd5);
+}
+
+:root[data-theme="burgundy"] .quiz-page .quiz-home-link,
+:root[data-theme="burgundy"] .quiz-page .quiz-theme-toggle {
+    border-color: var(--theme-border);
+    background-color: var(--theme-surface);
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .quiz-page .quiz-theme-toggle::before {
+    background: linear-gradient(135deg, #64243a 0 50%, #d8adb7 50%);
+}
+
+:root[data-theme="burgundy"] .quiz-page .gift-box__base {
+    border-color: rgba(100, 36, 58, 0.28);
+    background: linear-gradient(135deg, #9a5267, #64243a);
+}
+
+:root[data-theme="burgundy"] .quiz-page .gift-box__lid {
+    border-color: rgba(100, 36, 58, 0.28);
+    background: linear-gradient(135deg, #d8adb7, #b9788b);
+}
+
+:root[data-theme="burgundy"] .quiz-page .gift-box__base::before,
+:root[data-theme="burgundy"] .quiz-page .gift-box__lid::before {
+    background: linear-gradient(90deg, #f8e9ed, #e4c2cb);
+}
+
+:root[data-theme="burgundy"] .quiz-page .gift-box__bow::before,
+:root[data-theme="burgundy"] .quiz-page .gift-box__bow::after {
+    border-color: #efd8de;
+}
+
+:root[data-theme="burgundy"] .auth-page {
+    background:
+        radial-gradient(ellipse at 18% 38%, rgba(255, 249, 251, 0.95), transparent 46%),
+        linear-gradient(115deg, #f0dfe3, #d8adb7 58%, #f8f0f2);
+}
+
+:root[data-theme="burgundy"] .brand-panel h1,
+:root[data-theme="burgundy"] .brand-tagline,
+:root[data-theme="burgundy"] .brand-caption,
+:root[data-theme="burgundy"] .auth-tabs label,
+:root[data-theme="burgundy"] .auth-view h2,
+:root[data-theme="burgundy"] .field > label,
+:root[data-theme="burgundy"] .view-intro {
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .auth-card {
+    border-color: rgba(255, 242, 245, 0.9);
+    background: linear-gradient(135deg, rgba(255, 250, 251, 0.36), rgba(240, 223, 227, 0.22) 48%, rgba(255, 250, 251, 0.3));
+    box-shadow: 0 18px 48px rgba(72, 25, 43, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.92), inset 0 -1px 1px rgba(255, 255, 255, 0.38), inset 0 0 32px rgba(255, 250, 251, 0.22);
+}
+
+:root[data-theme="burgundy"] .input-shell {
+    border-color: rgba(255, 242, 245, 0.9);
+    background: rgba(255, 250, 251, 0.42);
+}
+
+:root[data-theme="burgundy"] .input-shell:focus-within {
+    border-color: var(--theme-burgundy);
+    background: rgba(255, 250, 251, 0.62);
+}
+
+:root[data-theme="burgundy"] .input-shell input {
+    color: var(--theme-text);
+}
+
+:root[data-theme="burgundy"] .text-link,
+:root[data-theme="burgundy"] .terms-option a,
+:root[data-theme="burgundy"] #page-login:checked ~ .auth-tabs label[for="page-login"],
+:root[data-theme="burgundy"] #page-signup:checked ~ .auth-tabs label[for="page-signup"],
+:root[data-theme="burgundy"] #page-forgot:checked ~ .auth-tabs label[for="page-forgot"],
+:root[data-theme="burgundy"] .auth-tabs label:hover {
+    color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] #page-login:checked ~ .auth-tabs label[for="page-login"],
+:root[data-theme="burgundy"] #page-signup:checked ~ .auth-tabs label[for="page-signup"],
+:root[data-theme="burgundy"] #page-forgot:checked ~ .auth-tabs label[for="page-forgot"],
+:root[data-theme="burgundy"] .auth-tabs label:hover {
+    border-bottom-color: var(--theme-burgundy);
+}
+
+:root[data-theme="burgundy"] .remember-option input,
+:root[data-theme="burgundy"] .terms-option input {
+    accent-color: var(--theme-burgundy);
+}
+
+.page-theme-toggle {
+    position: fixed;
+    z-index: 1000;
+    top: 22px;
+    right: 22px;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.52);
+    box-shadow: 0 6px 20px rgba(79, 57, 34, 0.14);
+    cursor: pointer;
+    font-size: 0;
+}
+
+.page-theme-toggle::before {
+    display: block;
+}
+
+:root[data-theme="burgundy"] .page-theme-toggle {
+    background: rgba(255, 250, 251, 0.7);
+}
+
+@media (max-width: 650px) {
+    .page-theme-toggle {
+        top: 14px;
+        right: 14px;
+        width: 40px;
+        height: 40px;
+    }
+}

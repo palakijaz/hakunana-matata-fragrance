@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Receipt | Hakuna Matata</title>
+  <link rel="stylesheet" href="css/navigation.css" />
+  <link rel="stylesheet" href="css/receipt.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <script src="theme.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header id="site-header" class="site-header">
+        <nav id="main-navigation" class="site-navigation glass-bar" aria-label="Main navigation">
+            <a id="brand" class="site-navigation__brand" href="home.html#home" aria-label="Hakuna Matata home">
+                <img id="brand-logo" class="site-navigation__logo" src="images/logo_o.png" alt="">
+                <span id="brand-name" class="site-navigation__brand-name">Hakuna Matata</span>
+                <span id="brand-tagline" class="site-navigation__tagline">Perfume Collection</span>
+            </a>
+
+            <ul id="primary-links" class="site-navigation__links">
+                <li><a class="site-navigation__link glass-target" href="home.html#home">Home</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">Product</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">New Arrival</a></li>
+                <li><a class="site-navigation__link glass-target" href="#footer-contact">Contact</a></li>
+            </ul>
+
+            <ul id="customer-links" class="site-navigation__actions" aria-label="Customer links">
+                <li><button type="button" class="site-navigation__action site-navigation__theme-toggle glass-target theme-toggle" aria-label="Switch to burgundy and blush theme" aria-pressed="false" title="Change color theme">Color theme</button></li>
+                <li><a id="wishlist-link" class="site-navigation__action glass-target" href="wishlist.html" aria-label="Wishlist">Wishlist</a></li>
+                <li><a id="account-link" class="site-navigation__action glass-target" href="login.html" aria-label="My account"><img class="site-navigation__account-icon" src="images/person-icon.png" alt="">My Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <!-- RECEIPT MAIN CONTENT -->
+  <main class="container-main">
+    <div class="receipt-card">
+
+      <!-- TOP CONFIRMATION BANNER -->
+      <div class="receipt-top">
+        <div class="check-badge"><i class="fa-solid fa-check"></i></div>
+        <span class="receipt-tag">OFFICIAL ORDER RECEIPT</span>
+        <h1>Thank You for Your Order!</h1>
+        <p>Your luxury fragrances are being carefully packed in our signature keepsake box.</p>
+      </div>
+
+      <!-- ORDER META STRIP -->
+      <div class="meta-grid">
+        <div class="meta-box">
+          <span>Order Number</span>
+          <strong>#HM-2026-841</strong>
+        </div>
+        <div class="meta-box">
+          <span>Order Date</span>
+          <strong>29 Nov 2026</strong>
+        </div>
+        <div class="meta-box">
+          <span>Payment Method</span>
+          <strong>Cash on Delivery (COD)</strong>
+        </div>
+        <div class="meta-box">
+          <span>Order Status</span>
+          <strong class="status-confirmed">Confirmed</strong>
+        </div>
+      </div>
+
+      <!-- CUSTOMER & DELIVERY INFO -->
+      <div class="info-grid">
+        <div class="info-block">
+          <h3>Billed &amp; Shipped To</h3>
+          <p><strong>Palak Ijaz</strong></p>
+          <p>House #14, Canal Road, Faisalabad</p>
+          <p>Phone: +92 300 1234567</p>
+          <p>Email: palak@example.com</p>
+        </div>
+
+        <div class="info-block">
+          <h3>Delivery &amp; Packaging</h3>
+          <p><strong>Standard Insured Courier</strong> (2–3 Business Days)</p>
+          <p>Gift Wrap: Complimentary Cream &amp; Gold Box</p>
+          <p>Brand Support: hello@hakunamatata.pk</p>
+        </div>
+      </div>
+
+      <!-- ITEMIZED RECEIPT TABLE -->
+      <div class="table-wrap">
+        <table class="receipt-table">
+          <thead>
+            <tr>
+              <th>Fragrance</th>
+              <th>Volume</th>
+              <th>Qty</th>
+              <th>Unit Price</th>
+              <th class="text-right">Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong><a href="productinfo.html">Golden Aura</a></strong>
+                <span class="sub-note">Eau De Parfum</span>
+              </td>
+              <td>100ml</td>
+              <td>1</td>
+              <td>PKR 8,500</td>
+              <td class="text-right">PKR 8,500</td>
+            </tr>
+            <tr>
+              <td>
+                <strong><a href="productinfo.html">Velvet Oud</a></strong>
+                <span class="sub-note">Eau De Parfum</span>
+              </td>
+              <td>100ml</td>
+              <td>1</td>
+              <td>PKR 9,200</td>
+              <td class="text-right">PKR 9,200</td>
+            </tr>
+            <tr>
+              <td>
+                <strong><a href="productinfo.html">Rose Quartz</a></strong>
+                <span class="sub-note">Eau De Parfum</span>
+              </td>
+              <td>100ml</td>
+              <td>1</td>
+              <td>PKR 8,000</td>
+              <td class="text-right">PKR 8,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- TOTALS SECTION -->
+      <div class="totals-section">
+        <div class="receipt-note">
+          <i class="fa-solid fa-sparkles"></i>
+          <span>100% Authentic Eau De Parfum • 7-Day Easy Exchange Policy</span>
+        </div>
+
+        <div class="totals-box">
+          <div class="total-row">
+            <span>Subtotal (3 Items)</span>
+            <span>PKR 25,700</span>
+          </div>
+          <div class="total-row">
+            <span>Shipping &amp; Handling</span>
+            <span class="free-text">FREE</span>
+          </div>
+          <div class="total-row">
+            <span>Luxury Gift Box</span>
+            <span>PKR 0</span>
+          </div>
+          <div class="total-row grand-total">
+            <span>Total Payable</span>
+            <strong>PKR 25,700</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTION BUTTONS -->
+      <div class="receipt-actions">
+        <a href="#print-info" class="btn-outline"><i class="fa-solid fa-print"></i> Print / Save PDF</a>
+        <a href="wishlist.html" class="btn-gold">Continue Shopping <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <span class="brand-monogram">HM</span>
+          <span class="brand-text">
+            <strong>HAKUNA MATATA</strong>
+            <small>PERFUME COLLECTION</small>
+          </span>
+        </div>
+        <p>Crafting memorable fragrances that define elegance, luxury, and your unique personality.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="receipt.html">Order Receipt</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <a href="wishlist.html#share-modal">Share Wishlist</a>
+        <a href="cart.html">Delivery Info</a>
+        <a href="checkout.html">Returns &amp; Refunds</a>
+      </div>
+
+      <div class="footer-col" id="footer-contact">
+        <h4>Contact Us</h4>
+        <span>+92 300 1234567</span>
+        <span>hello@hakunamatata.pk</span>
+        <span>Lahore &amp; Faisalabad, Pakistan</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Hakuna Matata Perfume Collection. All Rights Reserved.</span>
+      <div class="footer-payments">
+        <span>COD</span>
+        <span>JazzCash</span>
+        <span>EasyPaisa</span>
+        <span>Card</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PURE CSS (:target) PRINT NOTICE -->
+  <div id="print-info" class="modal-overlay">
+    <div class="modal-box">
+      <a href="#" class="modal-close" title="Close">&times;</a>
+      <h3>Save or Print Receipt</h3>
+      <p>Press <strong>Ctrl + P</strong> (or <strong>Cmd + P</strong> on Mac) in your browser to save this receipt as a PDF or print it cleanly.</p>
+      <a href="#" class="btn-gold">Got It</a>
+    </div>
+  </div>
+
+  <a class="floating-cart-link" href="cart.html" aria-label="Open shopping cart" title="Shopping cart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+      <circle cx="10" cy="20" r="1"></circle>
+      <circle cx="18" cy="20" r="1"></circle>
+    </svg>
+    <span class="floating-cart-link__label">Shopping cart</span>
+  </a>
+
+</body>
+</html>

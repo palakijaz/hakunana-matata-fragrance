@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Surprise | Hakuna Matata</title>
+    <link rel="stylesheet" href="css/quiz.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="theme.js" defer></script>
+</head>
+<body class="quiz-page">
+    <nav class="quiz-top-actions" aria-label="Page actions">
+        <a class="quiz-home-link" href="home.html">Return to Home</a>
+        <button class="quiz-theme-toggle theme-toggle" type="button" aria-label="Switch to burgundy and blush theme" aria-pressed="false" title="Change color theme">
+            Color theme
+        </button>
+    </nav>
+
+    <main class="quiz-content">
+        <p class="quiz-eyebrow">A LITTLE SURPRISE</p>
+        <h1>Choose your gift</h1>
+        <p class="quiz-instruction">Go on, tap the box and see what’s inside.</p>
+
+        <button class="gift-box" id="open-gift" type="button" aria-label="Open the gift box">
+            <span class="gift-box__bow" aria-hidden="true"></span>
+            <span class="gift-box__lid" aria-hidden="true"></span>
+            <span class="gift-box__base" aria-hidden="true"></span>
+        </button>
+    </main>
+
+    <dialog class="gift-message" id="gift-message" aria-labelledby="gift-message-text">
+        <form method="dialog">
+            <button class="gift-message__close" type="submit" aria-label="Close message">&times;</button>
+        </form>
+        <p id="gift-message-text">Bahut pta ha kia , LADLAY??</p>
+    </dialog>
+    <script>
+        const giftMessage = document.querySelector("#gift-message");
+        document.querySelector("#open-gift").addEventListener("click", () => giftMessage.showModal());
+    </script>
+</body>
+</html>

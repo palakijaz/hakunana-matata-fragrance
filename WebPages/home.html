@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Hakuna Matata perfumes, crafted to leave a lasting impression.">
+    <title>Hakuna Matata | Perfume Collection</title>
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/with_home.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="theme.js" defer></script>
+</head>
+<body>
+    <header id="site-header" class="site-header">
+        <nav id="main-navigation" class="site-navigation glass-bar" aria-label="Main navigation">
+            <a id="brand" class="site-navigation__brand" href="#home" aria-label="Hakuna Matata home">
+                <img id="brand-logo" class="site-navigation__logo" src="images/logo_o.png" alt="">
+                <span id="brand-name" class="site-navigation__brand-name">Hakuna Matata</span>
+                <span id="brand-tagline" class="site-navigation__tagline">Perfume Collection</span>
+            </a>
+
+            <ul id="primary-links" class="site-navigation__links">
+                <li><a class="site-navigation__link glass-target" href="#home" aria-current="page">Home</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">Product</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">New Arrival</a></li>
+                <li><a class="site-navigation__link glass-target" href="#footer-contact">Contact</a></li>
+            </ul>
+
+            <ul id="customer-links" class="site-navigation__actions" aria-label="Customer links">
+                <li><button type="button" class="site-navigation__action site-navigation__theme-toggle glass-target theme-toggle" aria-label="Switch to burgundy and blush theme" aria-pressed="false" title="Change color theme">Color theme</button></li>
+                <li><a id="wishlist-link" class="site-navigation__action glass-target" href="wishlist.html" aria-label="Wishlist">Wishlist</a></li>
+                <li><a id="account-link" class="site-navigation__action glass-target" href="#" aria-label="My account"><img class="site-navigation__account-icon" src="images/person-icon.png" alt="">My Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" aria-labelledby="hero-heading">
+            <div id="hero-copy">
+                <p id="hero-eyebrow">Discover your signature scent</p>
+                <h1 id="hero-heading">Elegance in<br>Every Spray</h1>
+                <p id="hero-description">Premium perfumes crafted with passion, designed to leave a lasting impression.</p>
+                <a id="shop-now-link" href="#best-sellers">Shop now</a>
+            </div>
+            <img id="hero-image" src="images/home.png" alt="A Hakuna Matata perfume bottle displayed on a stone stand">
+        </section>
+
+        <section id="service-benefits" aria-label="Our service benefits">
+            <article id="benefit-quality">
+                <img src="images/leaf.png" alt="">
+                <h2>Premium Quality</h2>
+                <p>Finest ingredients from around the world</p>
+            </article>
+            <article id="benefit-lasting">
+                <img src="images/long_lasting.png" alt="">
+                <h2>Long Lasting</h2>
+                <p>Feel the freshness that stays with you</p>
+            </article>
+            <article id="benefit-packaging">
+                <img src="images/badge.png" alt="">
+                <h2>Luxury Packaging</h2>
+                <p>Elegantly designed for a premium experience</p>
+            </article>
+            <article id="benefit-delivery">
+                <img src="images/delivery.png" alt="">
+                <h2>Fast Delivery</h2>
+                <p>Quick and safe delivery at your doorstep</p>
+            </article>
+        </section>
+
+        <section id="categories" aria-labelledby="categories-heading">
+            <header id="categories-header">
+                <p>Explore our collection</p>
+                <h2 id="categories-heading">Shop By Category</h2>
+            </header>
+            <div id="category-list">
+                <article id="category-for-her">
+                    <img src="images/for_her.jpg" alt="Perfume from the For Her collection">
+                    <h3>For Her</h3>
+                    <a href="#best-sellers">Discover now</a>
+                </article>
+                <article id="category-for-him">
+                    <img src="images/for_him.jpg" alt="Perfume from the For Him collection">
+                    <h3>For Him</h3>
+                    <a href="#best-sellers">Discover now</a>
+                </article>
+                <article id="category-unisex">
+                    <img src="images/for_unisex.jpg" alt="Perfume from the Unisex collection">
+                    <h3>Unisex</h3>
+                    <a href="#best-sellers">Discover now</a>
+                </article>
+                <article id="category-gift-sets">
+                    <img src="images/giftsets.jpg" alt="A Hakuna Matata perfume gift set">
+                    <h3>Gift Sets</h3>
+                    <a href="#best-sellers">Discover now</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="best-sellers" aria-labelledby="best-sellers-heading">
+            <header id="best-sellers-header">
+                <p>Best sellers</p>
+                <h2 id="best-sellers-heading">Our Most Loved</h2>
+            </header>
+            <div id="product-list">
+                <article id="product-golden-aura" class="product-card">
+                    <a href="productinfo.html" aria-label="View Golden Aura">
+                        <img src="images/for_her.jpg" alt="Golden Aura perfume from the For Her collection">
+                    </a>
+                    <div class="product-details">
+                        <h3><a href="productinfo.html">Golden Aura</a></h3>
+                        <p class="product-rating" aria-label="Rated 5 out of 5 stars">★★★★★ <span>(125)</span></p>
+                        <p class="product-price">PKR 8,500</p>
+                        <button type="button" id="add-golden-aura">Add to cart</button>
+                        <button type="button" id="wishlist-golden-aura" aria-label="Add Golden Aura to wishlist">Add to wishlist</button>
+                    </div>
+                </article>
+                <article id="product-velvet-oud" class="product-card">
+                    <a href="productinfo.html" aria-label="View Velvet Oud">
+                        <img src="images/for_him.jpg" alt="Velvet Oud perfume from the For Him collection">
+                    </a>
+                    <div class="product-details">
+                        <h3><a href="productinfo.html">Velvet Oud</a></h3>
+                        <p class="product-rating" aria-label="Rated 5 out of 5 stars">★★★★★ <span>(98)</span></p>
+                        <p class="product-price">PKR 9,200</p>
+                        <button type="button" id="add-velvet-oud">Add to cart</button>
+                        <button type="button" id="wishlist-velvet-oud" aria-label="Add Velvet Oud to wishlist">Add to wishlist</button>
+                    </div>
+                </article>
+                <article id="product-lumiere" class="product-card">
+                    <a href="productinfo.html" aria-label="View Lumière">
+                        <img src="images/for_unisex.jpg" alt="Lumière perfume from the Unisex collection">
+                    </a>
+                    <div class="product-details">
+                        <h3><a href="productinfo.html">Lumière</a></h3>
+                        <p class="product-rating" aria-label="Rated 5 out of 5 stars">★★★★★ <span>(110)</span></p>
+                        <p class="product-price">PKR 7,800</p>
+                        <button type="button" id="add-lumiere">Add to cart</button>
+                        <button type="button" id="wishlist-lumiere" aria-label="Add Lumière to wishlist">Add to wishlist</button>
+                    </div>
+                </article>
+                <article id="product-royal-essence" class="product-card">
+                    <a href="productinfo.html" aria-label="View Royal Essence">
+                        <img src="images/giftsets.jpg" alt="Royal Essence perfume gift set">
+                    </a>
+                    <div class="product-details">
+                        <h3><a href="productinfo.html">Royal Essence</a></h3>
+                        <p class="product-rating" aria-label="Rated 5 out of 5 stars">★★★★★ <span>(140)</span></p>
+                        <p class="product-price">PKR 10,500</p>
+                        <button type="button" id="add-royal-essence">Add to cart</button>
+                        <button type="button" id="wishlist-royal-essence" aria-label="Add Royal Essence to wishlist">Add to wishlist</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="new-arrivals" aria-labelledby="new-arrivals-heading">
+            <div id="new-arrivals-copy">
+                <p>New arrivals</p>
+                <h2 id="new-arrivals-heading">Discover Our<br>Latest Creations</h2>
+                <p>Freshly crafted fragrances for memorable moments.</p>
+                <a id="explore-arrivals-link" href="#best-sellers">Explore new arrivals</a>
+            </div>
+            <img id="new-arrivals-image" src="images/new_arrivals.jpg" alt="A Hakuna Matata perfume gift set from the latest collection">
+        </section>
+
+        <section id="testimonials" aria-labelledby="testimonials-heading">
+            <header id="testimonials-header">
+                <p>What our customers say</p>
+                <h2 id="testimonials-heading">Trusted by Thousands</h2>
+            </header>
+            <div id="testimonial-list">
+                <figure id="testimonial-ayesha">
+                    <figcaption>
+                        <h3>Ayesha Khan</h3>
+                        <p class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</p>
+                        <blockquote>The quality and fragrance are absolutely amazing! Hakuna Matata is now my go-to perfume collection.</blockquote>
+                    </figcaption>
+                </figure>
+                <figure id="testimonial-bilal">
+                    <figcaption>
+                        <h3>Bilal Ahmed</h3>
+                        <p class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</p>
+                        <blockquote>Long lasting and elegant. I always get compliments whenever I wear it.</blockquote>
+                    </figcaption>
+                </figure>
+                <figure id="testimonial-sara">
+                    <figcaption>
+                        <h3>Sara Malik</h3>
+                        <p class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</p>
+                        <blockquote>Luxury packaging and premium scents. Highly recommended!</blockquote>
+                    </figcaption>
+                </figure>
+            </div>
+            <nav id="testimonial-pagination" aria-label="Testimonial pages">
+                <a href="#testimonial-ayesha" aria-label="Show testimonial page 1" aria-current="page">1</a>
+                <a href="#testimonial-bilal" aria-label="Show testimonial page 2">2</a>
+                <a href="#testimonial-sara" aria-label="Show testimonial page 3">3</a>
+            </nav>
+        </section>
+
+        <section id="newsletter" class="glass-bar" aria-labelledby="newsletter-heading">
+            <div id="newsletter-copy">
+                <h2 id="newsletter-heading">Stay in the Scent</h2>
+                <p>Subscribe to get exclusive offers, new arrivals and fragrance tips.</p>
+            </div>
+            <form id="newsletter-form" action="#" method="post">
+                <label for="newsletter-email">Email address</label>
+                <input id="newsletter-email" name="email" type="email" placeholder="Enter your email address" required>
+                <button id="newsletter-submit" type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <section id="footer-brand" aria-label="About Hakuna Matata">
+            <a href="#home" aria-label="Hakuna Matata home">
+                <img src="images/logo_o.png" alt="">
+                <span>Hakuna Matata</span>
+            </a>
+            <p>Crafting memorable fragrances that define elegance, luxury and your unique personality.</p>
+        </section>
+        <nav id="footer-quick-links" aria-labelledby="quick-links-heading">
+            <h2 id="quick-links-heading">Quick Links</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="productsection.html">Product</a></li>
+                <li><a href="productsection.html">New Arrival</a></li>
+                <li><a href="#footer-contact">Contact Us</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </nav>
+        <nav id="footer-customer-service" aria-labelledby="customer-service-heading">
+            <h2 id="customer-service-heading">Customer Service</h2>
+            <ul>
+                <li><a href="#">My Account</a></li>
+                <li><a href="#">Order Tracking</a></li>
+                <li><a href="#">Shipping &amp; Delivery</a></li>
+                <li><a href="#">Returns &amp; Refunds</a></li>
+                <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+        </nav>
+        <section id="footer-contact" aria-labelledby="follow-us-heading">
+            <h2 id="follow-us-heading">Follow Us</h2>
+            <ul id="social-links">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">TikTok</a></li>
+                <li><a href="#">YouTube</a></li>
+            </ul>
+            <address>
+                <a href="tel:+923001234567">+92 300 1234567</a>
+                <a href="mailto:hello@hakunamatata.com">hello@hakunamatata.com</a>
+                <span>Lahore, Pakistan</span>
+            </address>
+        </section>
+        <div id="footer-bottom">
+            <p>&copy; 2025 Hakuna Matata Perfume Collection. All Rights Reserved.</p>
+            <ul id="payment-methods" aria-label="Accepted payment methods">
+                <li>Visa</li>
+                <li>Mastercard</li>
+                <li>Easypaisa</li>
+                <li>JazzCash</li>
+            </ul>
+        </div>
+    </footer>
+    <a class="floating-cart-link" href="cart.html" aria-label="Open shopping cart" title="Shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+            <circle cx="10" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+        <span class="floating-cart-link__label">Shopping cart</span>
+    </a>
+    <script>
+        document.querySelectorAll(".glass-bar, .glass-target").forEach((surface) => {
+            surface.addEventListener("pointermove", (event) => {
+                const bounds = surface.getBoundingClientRect();
+                surface.style.setProperty("--glass-x", `${event.clientX - bounds.left}px`);
+                surface.style.setProperty("--glass-y", `${event.clientY - bounds.top}px`);
+            });
+        });
+    </script>
+</body>
+</html>

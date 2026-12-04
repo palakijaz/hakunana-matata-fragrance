@@ -1,0 +1,794 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-width: 320px;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    color: #281d12;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.auth-page {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.12fr);
+    align-items: center;
+    gap: 3.2vw;
+    min-height: 100vh;
+    padding: 5vh 5vw;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 18% 38%, rgba(255, 249, 235, 0.95), transparent 46%),
+        linear-gradient(115deg, #f3e2ca, #dbc2a5 58%, #f0dfc9);
+}
+
+.scene-image-space {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    overflow: hidden;
+    background-image: url("../images/blah.png");
+    background-position: center center;
+    background-position-x: calc(0% - 50px);
+    background-position-y: bottom;
+    background-repeat: no-repeat;
+    background-size: 104% 120%;
+    background-position: calc(0% - 50px) 60%;}
+
+.scene-image-space::after {
+    position: absolute;
+background: rgba(235, 216, 194, 0.10);
+    content: "";
+    inset: 0;
+    pointer-events: none;
+}
+
+.scene-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.brand-panel {
+    display: flex;
+    min-width: 0;
+    height: 90vh;
+    max-height: 900px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.brand-emblem {
+    display: grid;
+    width: 88px;
+    height: 88px;
+    flex: 0 0 auto;
+    margin: 0 0 4px;
+    place-items: center;
+}
+
+.brand-emblem > a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.brand-emblem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-panel h1 {
+    margin: 0;
+    color: #21180f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.55vw, 3.7rem);
+    font-weight: 400;
+    letter-spacing: 0.035em;
+    line-height: 1.05;
+    white-space: nowrap;
+}
+
+.brand-tagline {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 15px 0 0;
+    color: #34271a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(10px, 1.1vw, 15px);
+    letter-spacing: 0.26em;
+    white-space: nowrap;
+}
+
+.brand-tagline span {
+    width: 27px;
+    height: 1px;
+    background: #ad7527;
+}
+
+.perfume-image-space {
+    position: relative;
+    display: grid;
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+    place-items: center;
+}
+
+.perfume-image-space img {
+    width: min(78%, 390px);
+    height: 90%;
+    object-fit: contain;
+    filter: drop-shadow(0 16px 16px rgba(94, 57, 20, 0.2));
+}
+
+.brand-caption {
+    margin: 0;
+    color: #34271a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(14px, 1.4vw, 19px);
+    line-height: 1.45;
+}
+
+.caption-rule {
+    width: 28px;
+    height: 1px;
+    margin-top: 15px;
+    background: #ad7527;
+}
+
+.auth-card {
+    position: relative;
+    isolation: isolate;
+    justify-self: end;
+    width: 100%;
+    max-width: 530px;
+    min-height: 90vh;
+    max-height: 92vh;
+    padding: 43px clamp(28px, 4vw, 54px) 28px;
+    overflow-y: auto;
+    border: 2px solid rgba(255, 255, 255, 0.86);
+    border-radius: 44px;
+    background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.16),
+    rgba(255, 255, 255, 0.06) 48%,
+    rgba(255, 255, 255, 0.12)
+);
+    box-shadow:
+        0 18px 48px rgba(77, 51, 26, 0.16),
+        inset 0 1px 1px rgba(255, 255, 255, 0.92),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.38),
+        inset 0 0 32px rgba(255, 255, 255, 0.2);
+   -webkit-backdrop-filter: blur(32px) saturate(120%) brightness(1.08);
+backdrop-filter: blur(32px) saturate(120%) brightness(1.08);
+}
+
+.auth-card::before {
+    position: absolute;
+    z-index: 0;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: inherit;
+    background:
+    radial-gradient(
+        120% 70% at 2% 2%,
+        rgba(255, 255, 255, 0.20),
+        transparent 58%
+    ),
+    radial-gradient(
+        80% 60% at 100% 100%,
+        rgba(255, 255, 255, 0.08),
+        transparent 70%
+    ),
+    linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.10),
+        transparent 42%,
+        rgba(255, 255, 255, 0.05)
+    );
+    content: "";
+    inset: 0;
+    pointer-events: none;
+}
+
+.auth-card::after {
+    position: absolute;
+    z-index: 2;
+    top: 1px;
+    right: 12%;
+    left: 12%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent);
+    content: "";
+    pointer-events: none;
+}
+
+.auth-card > :not(.page-control) {
+    position: relative;
+    z-index: 1;
+}
+
+.page-control {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.auth-tabs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(10px, 2.3vw, 30px);
+    margin: 0 0 31px;
+    white-space: nowrap;
+}
+
+.auth-tabs label {
+    padding: 0 0 12px;
+    border-bottom: 2px solid transparent;
+    color: #34291e;
+    cursor: pointer;
+    font-size: clamp(10px, 1.05vw, 14px);
+    transition: color 160ms ease, border-color 160ms ease;
+}
+
+.auth-tabs > span {
+    margin-top: -12px;
+    color: rgba(80, 65, 50, 0.48);
+    font-size: 13px;
+}
+
+#page-login:checked ~ .auth-tabs label[for="page-login"],
+#page-signup:checked ~ .auth-tabs label[for="page-signup"],
+#page-forgot:checked ~ .auth-tabs label[for="page-forgot"],
+.auth-tabs label:hover {
+    border-bottom-color: #a76b18;
+    color: #a76b18;
+    font-weight: 700;
+}
+
+#page-login:focus-visible ~ .auth-tabs label[for="page-login"],
+#page-signup:focus-visible ~ .auth-tabs label[for="page-signup"],
+#page-forgot:focus-visible ~ .auth-tabs label[for="page-forgot"] {
+    outline: 2px solid #a76b18;
+    outline-offset: 4px;
+}
+
+.auth-view {
+    display: none;
+}
+
+#page-login:checked ~ .auth-content #login,
+#page-signup:checked ~ .auth-content #signup,
+#page-forgot:checked ~ .auth-content #forgot {
+    display: block;
+}
+
+.auth-view h2 {
+    margin: 0 0 9px;
+    color: #281d12;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(23px, 2.3vw, 30px);
+    font-weight: 400;
+    text-align: center;
+}
+
+.view-intro {
+    max-width: 390px;
+    margin: 0 auto 25px;
+    color: #3c3024;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.auth-view form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field > label {
+    color: #31261c;
+    font-size: 13px;
+}
+
+.input-shell {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    min-height: 60px;
+    align-items: center;
+    gap: 14px;
+    padding: 0 16px;
+    border: 1px solid rgba(255, 255, 255, 0.91);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.24);
+    transition: border-color 160ms ease, background 160ms ease;
+}
+
+.input-shell:focus-within {
+    border-color: #b77c2b;
+    background: rgba(255, 255, 255, 0.38);
+}
+
+.input-shell input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #302419;
+    font-size: 13px;
+}
+
+.input-shell input::placeholder {
+    color: #82776c;
+    opacity: 1;
+}
+
+.field-icon,
+.field-action {
+    display: grid;
+    width: 21px;
+    height: 24px;
+    flex: 0 0 21px;
+    place-items: center;
+}
+
+.field-icon img,
+.field-action img,
+.forgot-icon img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.field-action {
+    margin-left: auto;
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: -1px;
+    font-size: 12px;
+}
+
+.remember-option,
+.terms-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.remember-option input,
+.terms-option input {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    margin: 0;
+    accent-color: #ae7628;
+}
+
+.text-link,
+.terms-option a {
+    color: #a66a15;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.text-link:hover,
+.terms-option a:hover {
+    text-decoration: underline;
+}
+
+.primary-button {
+    width: 100%;
+    min-height: 51px;
+    padding: 0 16px;
+    border: 1px solid rgba(187, 131, 53, 0.75);
+    border-radius: 11px;
+    background: linear-gradient(105deg, #efc783, #d6a057);
+    color: #21180f;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    transition: filter 160ms ease, transform 160ms ease;
+}
+
+.primary-button:hover {
+    filter: brightness(1.05);
+}
+
+.primary-button:active {
+    transform: translateY(1px);
+}
+
+.or-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 26px 0 18px;
+    color: #766b5e;
+    font-size: 12px;
+}
+
+.or-divider::before,
+.or-divider::after {
+    height: 1px;
+    flex: 1;
+    background: rgba(255, 255, 255, 0.72);
+    content: "";
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-button {
+    display: grid;
+    width: 70px;
+    height: 62px;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.23);
+    cursor: pointer;
+}
+
+.social-button img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.account-prompt {
+    margin: 28px 0 0;
+    color: #34291e;
+    font-size: 13px;
+    text-align: center;
+}
+
+.account-prompt .text-link {
+    margin-left: 8px;
+    font-weight: 700;
+}
+
+.account-prompt .text-link span {
+    padding-left: 5px;
+    font-size: 19px;
+    vertical-align: -1px;
+}
+
+.signup-view h2 {
+    margin-bottom: 5px;
+    font-size: clamp(21px, 2vw, 26px);
+    text-align: left;
+}
+
+.signup-view .view-intro {
+    margin: 0 0 16px;
+    text-align: left;
+}
+
+.signup-view form {
+    gap: 12px;
+}
+
+.signup-name-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.signup-view .input-shell {
+    min-height: 52px;
+    gap: 12px;
+    padding: 0 13px;
+}
+
+.signup-view .field-icon,
+.signup-view .field-action {
+    width: 19px;
+    height: 22px;
+    flex-basis: 19px;
+}
+
+.signup-view .terms-option {
+    align-items: flex-start;
+    margin: 3px 0 1px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.signup-view .terms-option input {
+    margin-top: 1px;
+}
+
+.signup-view .primary-button {
+    min-height: 50px;
+}
+
+.signup-view .or-divider {
+    margin: 17px 0 14px;
+}
+
+.signup-view .social-button {
+    height: 58px;
+}
+
+.signup-view .account-prompt {
+    margin-top: 20px;
+}
+
+.forgot-view {
+    padding-top: 9px;
+    text-align: center;
+}
+
+.forgot-icon {
+    display: grid;
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 22px;
+    place-items: center;
+    border: 1px solid rgba(166, 106, 31, 0.35);
+    border-radius: 50%;
+}
+
+.forgot-icon img {
+    width: 22px;
+    height: 22px;
+}
+
+.forgot-view h2 {
+    margin-bottom: 8px;
+}
+
+.forgot-view .view-intro {
+    margin-bottom: 30px;
+}
+
+.forgot-view form {
+    gap: 16px;
+}
+
+.forgot-view .account-prompt {
+    margin-top: 27px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+@media (max-width: 820px) {
+    .auth-page {
+        grid-template-columns: minmax(0, 0.8fr) minmax(360px, 1.2fr);
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .brand-panel h1 {
+        font-size: clamp(25px, 4vw, 38px);
+        letter-spacing: 1px;
+    }
+
+    .brand-tagline {
+        gap: 7px;
+        letter-spacing: 2px;
+    }
+
+    .brand-tagline span {
+        width: 16px;
+    }
+
+    .auth-card {
+        padding-right: 28px;
+        padding-left: 28px;
+    }
+}
+
+@media (max-width: 650px) {
+    .auth-page {
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+        gap: 18px;
+        padding: 22px 14px;
+        overflow: auto;
+    }
+
+    .scene-image-space {
+        background-position: center;
+        background-size: cover;
+    }
+
+    .brand-panel {
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+
+    .brand-emblem {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 7px;
+        font-size: 16px;
+    }
+
+    .brand-panel h1 {
+        font-size: clamp(24px, 7vw, 38px);
+    }
+
+    .brand-tagline {
+        margin-top: 7px;
+        font-size: 10px;
+    }
+
+    .perfume-image-space,
+    .brand-caption,
+    .caption-rule {
+        display: none;
+    }
+
+    .auth-card {
+        width: min(100%, 520px);
+        min-height: 0;
+        max-height: none;
+        justify-self: center;
+        padding: 30px 22px;
+        border-radius: 30px;
+    }
+
+    .auth-tabs {
+        gap: clamp(8px, 3vw, 18px);
+        margin-bottom: 25px;
+    }
+
+    .auth-tabs label {
+        padding-bottom: 9px;
+        font-size: clamp(9px, 2.6vw, 12px);
+    }
+
+    .auth-tabs > span {
+        font-size: 11px;
+    }
+
+    .input-shell {
+        min-height: 54px;
+    }
+
+    .signup-name-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+}
+
+@media (min-aspect-ratio: 1.8 / 1) {
+    .scene-image-space::before {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 55%;
+        background-image: url("../images/perfume_background.png");
+        background-position: right center;
+        background-repeat: no-repeat;
+        background-size: auto 100%;
+        content: "";
+        filter: blur(14px);
+        opacity: 0.72;
+        transform: scale(1.04);
+    }
+}
+
+@media (max-height: 700px) and (min-width: 651px) {
+    .auth-page {
+        padding-top: 2vh;
+        padding-bottom: 2vh;
+    }
+
+    .brand-panel {
+        height: 96vh;
+    }
+
+    .brand-emblem {
+        width: 76px;
+        height: 76px;
+        margin-bottom: 7px;
+    }
+
+    .brand-tagline {
+        margin-top: 9px;
+    }
+
+    .auth-card {
+        min-height: 94vh;
+        max-height: 96vh;
+        padding-top: 27px;
+        padding-bottom: 18px;
+    }
+
+    .auth-tabs {
+        margin-bottom: 22px;
+    }
+
+    .auth-view form {
+        gap: 14px;
+    }
+
+    .input-shell {
+        min-height: 54px;
+    }
+
+    .or-divider {
+        margin-top: 18px;
+        margin-bottom: 12px;
+    }
+
+    .social-button {
+        height: 54px;
+    }
+
+    .account-prompt {
+        margin-top: 19px;
+    }
+
+    .signup-view form {
+        gap: 9px;
+    }
+
+    .signup-view .input-shell {
+        min-height: 48px;
+    }
+
+    .signup-view .or-divider {
+        margin-top: 13px;
+        margin-bottom: 10px;
+    }
+
+    .signup-view .account-prompt {
+        margin-top: 14px;
+    }
+}

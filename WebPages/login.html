@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | Hakuna Matata Perfume Collection</title>
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script src="theme.js" defer></script>
+</head>
+<body>
+    <main class="auth-page">
+        <div class="scene-image-space" aria-hidden="true">
+            <!-- The background image is set in login.css. -->
+        </div>
+
+        <section class="brand-panel" aria-label="Hakuna Matata Perfume Collection">
+            <div class="brand-emblem">
+                <a href="home.html" aria-label="Go to Hakuna Matata home">
+                    <img src="images/logo_o.png" alt="Hakuna Matata logo">
+                </a>
+            </div>
+
+            <h1>HAKUNA MATATA</h1>
+            <p class="brand-tagline"><span></span>PERFUME COLLECTION<span></span></p>
+
+            <div class="perfume-image-space">
+                <!-- Add your perfume bottle image here:
+                     <img src="images/your-perfume.png" alt="Hakuna Matata perfume"> -->
+            </div>
+
+            <p class="brand-caption">Embrace Every Moment,<br>Leave a Lasting Impression</p>
+            <span class="caption-rule" aria-hidden="true"></span>
+        </section>
+
+        <section class="auth-card" aria-label="Account forms">
+            <input class="page-control" type="radio" name="account-page" id="page-login" checked>
+            <input class="page-control" type="radio" name="account-page" id="page-signup">
+            <input class="page-control" type="radio" name="account-page" id="page-forgot">
+
+            <nav class="auth-tabs" aria-label="Account pages">
+                <label for="page-login">LOGIN</label>
+                <span aria-hidden="true">|</span>
+                <label for="page-signup">SIGN UP</label>
+                <span aria-hidden="true">|</span>
+                <label for="page-forgot">FORGOT PASSWORD</label>
+            </nav>
+
+            <div class="auth-content">
+                <section class="auth-view login-view" id="login">
+                    <h2 class="visually-hidden">Login</h2>
+
+                    <form id="login-form" action="#" method="post">
+                        <div class="field">
+                            <label for="login-email">Email address</label>
+                            <div class="input-shell">
+                                <span class="field-icon" aria-hidden="true">
+                                <img src="images/email-mark.png" alt="">
+                                </span>
+                                <input type="email" id="login-email" name="email" autocomplete="email" placeholder="Enter your email" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="login-password">Password</label>
+                            <div class="input-shell">
+                                <span class="field-icon" aria-hidden="true">
+                                    <img src="images/lock-mark.png" alt="">
+                                </span>
+                                <input type="password" id="login-password" name="password" autocomplete="current-password" placeholder="Enter your password" required>
+                                <span class="field-action" aria-hidden="true">
+                                    <img src="images/eye-mark.png" alt="">
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="login-options">
+                            <label class="remember-option" for="remember-me">
+                                <input type="checkbox" id="remember-me" name="remember">
+                                <span>Remember me</span>
+                            </label>
+                            <label class="text-link" for="page-forgot">Forgot password?</label>
+                        </div>
+
+                        <button class="primary-button" type="submit">SIGN IN</button>
+                    </form>
+
+                    <div class="or-divider"><span>OR</span></div>
+
+                    <div class="social-buttons">
+                        <button class="social-button" type="button" aria-label="Continue with Google">
+                            <img src="images/google-mark.png" alt="Google">
+                        </button>
+                        <button class="social-button" type="button" aria-label="Continue with Apple">
+                            <img src="images/apple-mark.png" alt="">
+                        </button>
+                    </div>
+
+                    <p class="account-prompt">Don't have an account?
+                        <label class="text-link" for="page-signup">Sign up <span aria-hidden="true">›</span></label>
+                    </p>
+                </section>
+
+                <section class="auth-view signup-view" id="signup">
+                    <h2>Create your account</h2>
+                    <p class="view-intro">Join us and discover exclusive fragrances.</p>
+
+                    <form id="signup-form" action="#" method="post">
+                        <div class="signup-name-fields">
+                            <div class="input-shell">
+                                <span class="field-icon" aria-hidden="true">
+                                    <img src="images/person-mark.png" alt="">
+                                </span>
+                                <label class="visually-hidden" for="first-name">First name</label>
+                                <input type="text" id="first-name" name="first_name" autocomplete="given-name" placeholder="First name" required>
+                            </div>
+                            <div class="input-shell">
+                                <span class="field-icon" aria-hidden="true">
+                                    <img src="images/person-mark.png" alt="">
+                                </span>
+                                <label class="visually-hidden" for="last-name">Last name</label>
+                                <input type="text" id="last-name" name="last_name" autocomplete="family-name" placeholder="Last name" required>
+                            </div>
+                        </div>
+
+                        <div class="input-shell">
+                            <span class="field-icon" aria-hidden="true">
+                                <img src="images/email-mark.png" alt="">
+                            </span>
+                            <label class="visually-hidden" for="signup-email">Email address</label>
+                            <input type="email" id="signup-email" name="email" autocomplete="email" placeholder="Email address" required>
+                        </div>
+
+                        <div class="input-shell">
+                            <span class="field-icon" aria-hidden="true">
+                                <img src="images/lock-mark.png" alt="">
+                            </span>
+                            <label class="visually-hidden" for="signup-password">Create password</label>
+                            <input type="password" id="signup-password" name="password" autocomplete="new-password" placeholder="Create password" required>
+                            <span class="field-action" aria-hidden="true">
+                                <img src="images/eye-mark.png" alt="">
+                            </span>
+                        </div>
+
+                        <div class="input-shell">
+                            <span class="field-icon" aria-hidden="true">
+                                <img src="images/lock-mark.png" alt="">
+                            </span>
+                            <label class="visually-hidden" for="confirm-password">Confirm password</label>
+                            <input type="password" id="confirm-password" name="confirm_password" autocomplete="new-password" placeholder="Confirm password" required>
+                            <span class="field-action" aria-hidden="true">
+                                <img src="images/eye-mark.png" alt="">
+                            </span>
+                        </div>
+
+                        <label class="terms-option" for="agree-terms">
+                            <input type="checkbox" id="agree-terms" name="agree_terms" required>
+                            <span>I agree to the <a href="#terms">Terms of Service</a> and <a href="#privacy">Privacy Policy</a></span>
+                        </label>
+
+                        <button class="primary-button" type="submit">CREATE ACCOUNT</button>
+                    </form>
+
+                    <div class="or-divider"><span>OR</span></div>
+
+                    <div class="social-buttons">
+                        <button class="social-button" type="button" aria-label="Continue with Google">
+                            <img src="images/google-mark.png" alt="">
+                        </button>
+                        <button class="social-button" type="button" aria-label="Continue with Apple">
+                            <img src="images/apple-mark.png" alt="">
+                        </button>
+                    </div>
+
+                    <p class="account-prompt">Already have an account?
+                        <label class="text-link" for="page-login">Login <span aria-hidden="true">›</span></label>
+                    </p>
+                </section>
+
+                <section class="auth-view forgot-view" id="forgot">
+                    <div class="forgot-icon" aria-hidden="true">
+                        <img src="images/lock-mark.png" alt="">
+                    </div>
+                    <h2>Forgot Password?</h2>
+                    <p class="view-intro">No worries! Enter your email address and we’ll<br class="desktop-break"> send you a link to reset your password.</p>
+
+                    <form action="#" method="post">
+                        <div class="input-shell">
+                            <span class="field-icon" aria-hidden="true">
+                                <img src="images/email-mark.png" alt="">
+                            </span>
+                            <label class="visually-hidden" for="reset-email">Email address</label>
+                            <input type="email" id="reset-email" name="email" autocomplete="email" placeholder="Enter your email address" required>
+                        </div>
+
+                        <button class="primary-button" type="submit">SEND RESET LINK</button>
+                    </form>
+
+                    <div class="or-divider"><span>OR</span></div>
+
+                    <div class="social-buttons">
+                        <button class="social-button" type="button" aria-label="Continue with Google">
+                            <img src="images/google-mark.png" alt="">
+                        </button>
+                        <button class="social-button" type="button" aria-label="Continue with Apple">
+                            <img src="images/apple-mark.png" alt="">
+                        </button>
+                    </div>
+
+                    <p class="account-prompt">Remember your password?
+                        <label class="text-link" for="page-login">Login <span aria-hidden="true">›</span></label>
+                    </p>
+                </section>
+            </div>
+        </section>
+    </main>
+    <button type="button" class="site-navigation__theme-toggle theme-toggle page-theme-toggle" aria-label="Switch to burgundy and blush theme" aria-pressed="false" title="Change color theme">Color theme</button>
+    <script>
+        const redirectToHome = () => {
+            window.location.href = "home.html";
+        };
+
+        document.querySelectorAll("#login-form, #signup-form").forEach((form) => {
+            form.addEventListener("submit", (event) => {
+                event.preventDefault();
+                redirectToHome();
+            });
+        });
+
+        document.querySelectorAll(".social-button").forEach((button) => {
+            button.addEventListener("click", redirectToHome);
+        });
+    </script>
+</body>
+</html>    

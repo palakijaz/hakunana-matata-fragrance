@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Hakuna Matata</title>
+  <link rel="stylesheet" href="css/navigation.css" />
+  <link rel="stylesheet" href="css/checkout.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <script src="theme.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<!-- HEADER / NAVBAR -->
+ <header id="site-header" class="site-header">
+        <nav id="main-navigation" class="site-navigation glass-bar" aria-label="Main navigation">
+            <a id="brand" class="site-navigation__brand" href="home.html#home" aria-label="Hakuna Matata home">
+                <img id="brand-logo" class="site-navigation__logo" src="images/logo_o.png" alt="">
+                <span id="brand-name" class="site-navigation__brand-name">Hakuna Matata</span>
+                <span id="brand-tagline" class="site-navigation__tagline">Perfume Collection</span>
+            </a>
+
+            <ul id="primary-links" class="site-navigation__links">
+                <li><a class="site-navigation__link glass-target" href="home.html#home">Home</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">Product</a></li>
+                <li><a class="site-navigation__link glass-target" href="productsection.html">New Arrival</a></li>
+                <li><a class="site-navigation__link glass-target" href="#footer-contact">Contact</a></li>
+            </ul>
+
+            <ul id="customer-links" class="site-navigation__actions" aria-label="Customer links">
+                <li><button type="button" class="site-navigation__action site-navigation__theme-toggle glass-target theme-toggle" aria-label="Switch to burgundy and blush theme" aria-pressed="false" title="Change color theme">Color theme</button></li>
+                <li><a id="wishlist-link" class="site-navigation__action glass-target" href="wishlist.html" aria-label="Wishlist">Wishlist</a></li>
+                <li><a id="account-link" class="site-navigation__action glass-target" href="login.html" aria-label="My account"><img class="site-navigation__account-icon" src="images/person-icon.png" alt="">My Account</a></li>
+            </ul>
+        </nav>
+    </header>
+  <!-- CHECKOUT BANNER -->
+  <section class="page-banner">
+    <div class="banner-inner">
+      <div class="breadcrumb">Home &gt; Shopping Bag &gt; Checkout</div>
+      <h1>Checkout</h1>
+      <p>Complete your shipping and payment details to place your order.</p>
+    </div>
+  </section>
+
+  <!-- CHECKOUT MAIN CONTENT -->
+  <main class="container-main">
+    <div class="checkout-layout">
+
+      <!-- LEFT COLUMN: SHIPPING & PAYMENT FORM -->
+      <section class="checkout-form-panel">
+        <div class="panel-header">
+          <h2>Shipping Details</h2>
+          <a href="cart.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Bag</a>
+        </div>
+
+        <form action="#order-confirmed" class="checkout-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Palak" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Ijaz" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="0300-1234567" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Street Address</label>
+            <input type="text" id="address" placeholder="House #, Street, Area" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="city">City</label>
+              <select id="city" required>
+                <option value="">Select City</option>
+                <option value="lahore">Lahore</option>
+                <option value="faisalabad">Faisalabad</option>
+                <option value="islamabad">Islamabad</option>
+                <option value="karachi">Karachi</option>
+                <option value="rawalpindi">Rawalpindi</option>
+                <option value="multan">Multan</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="postal">Postal Code</label>
+              <input type="text" id="postal" placeholder="54000" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Order / Gift Notes (Optional)</label>
+            <textarea id="notes" rows="2" placeholder="Any delivery instructions or gift card message..."></textarea>
+          </div>
+
+          <!-- PAYMENT METHOD -->
+          <div class="payment-section">
+            <h3>Payment Method</h3>
+            <div class="payment-options">
+              <label class="pay-option">
+                <input type="radio" name="payment" checked />
+                <div class="pay-card">
+                  <i class="fa-solid fa-money-bill-wave"></i>
+                  <div>
+                    <strong>Cash on Delivery (COD)</strong>
+                    <span>Pay in cash when your parcel arrives</span>
+                  </div>
+                </div>
+              </label>
+
+              <label class="pay-option">
+                <input type="radio" name="payment" />
+                <div class="pay-card">
+                  <i class="fa-solid fa-mobile-screen-button"></i>
+                  <div>
+                    <strong>JazzCash / EasyPaisa</strong>
+                    <span>Instant mobile wallet transfer</span>
+                  </div>
+                </div>
+              </label>
+
+              <label class="pay-option">
+                <input type="radio" name="payment" />
+                <div class="pay-card">
+                  <i class="fa-regular fa-credit-card"></i>
+                  <div>
+                    <strong>Credit / Debit Card</strong>
+                    <span>Visa &amp; Mastercard secure payment</span>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-gold full-btn">Place Order • PKR 25,700 <i class="fa-solid fa-check"></i></button>
+        </form>
+      </section>
+
+      <!-- RIGHT COLUMN: ORDER SUMMARY -->
+      <aside class="summary-panel">
+        <h2>Your Order (3)</h2>
+
+        <div class="mini-items">
+          <div class="mini-item">
+            <div class="mini-img">
+              <img src="images/golden-aura.jpg" alt="Golden Aura" />
+            </div>
+            <div class="mini-details">
+              <strong>Golden Aura</strong>
+              <span>100ml × 1</span>
+            </div>
+            <div class="mini-price">PKR 8,500</div>
+          </div>
+
+          <div class="mini-item">
+            <div class="mini-img">
+              <img src="images/velvet-oud.jpg" alt="Velvet Oud" />
+            </div>
+            <div class="mini-details">
+              <strong>Velvet Oud</strong>
+              <span>100ml × 1</span>
+            </div>
+            <div class="mini-price">PKR 9,200</div>
+          </div>
+
+          <div class="mini-item">
+            <div class="mini-img">
+              <img src="images/rose-quartz.jpg" alt="Rose Quartz" />
+            </div>
+            <div class="mini-details">
+              <strong>Rose Quartz</strong>
+              <span>100ml × 1</span>
+            </div>
+            <div class="mini-price">PKR 8,000</div>
+          </div>
+        </div>
+
+        <div class="summary-rows">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span>PKR 25,700</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span class="free-tag">FREE</span>
+          </div>
+          <div class="summary-row">
+            <span>Luxury Gift Box</span>
+            <span>Included</span>
+          </div>
+        </div>
+
+        <div class="summary-total">
+          <span>Total Payable</span>
+          <strong>PKR 25,700</strong>
+        </div>
+
+        <div class="secure-note">
+          <i class="fa-solid fa-lock"></i>
+          <span>256-bit SSL Encrypted &amp; 100% Authentic Fragrances</span>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+<!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <span class="brand-monogram">HM</span>
+          <span class="brand-text">
+            <strong>HAKUNA MATATA</strong>
+            <small>PERFUME COLLECTION</small>
+          </span>
+        </div>
+        <p>Crafting memorable fragrances that define elegance, luxury, and your unique personality.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <a href="wishlist.html#share-modal">Share Wishlist</a>
+        <a href="cart.html">Delivery Info</a>
+        <a href="checkout.html">Returns &amp; Refunds</a>
+      </div>
+
+      <div class="footer-col" id="footer-contact">
+        <h4>Contact Us</h4>
+        <span>+92 300 1234567</span>
+        <span>hello@hakunamatata.pk</span>
+        <span>Lahore &amp; Faisalabad, Pakistan</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Hakuna Matata Perfume Collection. All Rights Reserved.</span>
+      <div class="footer-payments">
+        <span>COD</span>
+        <span>JazzCash</span>
+        <span>EasyPaisa</span>
+        <span>Card</span>
+      </div>
+    </div>
+  </footer>
+  <!-- PURE CSS (:target) ORDER CONFIRMATION MODAL -->
+  <div id="order-confirmed" class="modal-overlay">
+    <div class="modal-box">
+      <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h3>Order Placed Successfully!</h3>
+      <p>Thank you for shopping with <strong>Hakuna Matata Perfumes</strong>. Your order <strong>#HM-2026</strong> is being prepared.</p>
+      <div class="modal-actions">
+        <a href="wishlist.html" class="btn-gold">Back to Wishlist</a>
+        <a href="cart.html" class="btn-outline">View Bag</a>
+      </div>
+    </div>
+  </div>
+
+  <a class="floating-cart-link" href="cart.html" aria-label="Open shopping cart" title="Shopping cart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"></path>
+      <circle cx="10" cy="20" r="1"></circle>
+      <circle cx="18" cy="20" r="1"></circle>
+    </svg>
+    <span class="floating-cart-link__label">Shopping cart</span>
+  </a>
+
+</body>
+</html>
