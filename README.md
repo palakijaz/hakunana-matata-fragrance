@@ -1,25 +1,3 @@
-## Links
-- **Repository:** https://github.com/palakijaz/hakunana-matata-fragrance
-- **Live Demo (GitHub Pages):** https://palakijaz.github.io/hakunana-matata-fragrance/
-```[cite: 4]
-
-### 2. Adding a License
-For a standard open-source or portfolio project, the **MIT License** is the simplest choice because it lets others view or reuse the code with attribution. If this is a strict university submission, check your course guidelines first—some instructors prefer no open license or a course-specific policy.
-
-<Steps>
-  <Step subtitle="GitHub repository" title="Create a LICENSE File">
-    On `[https://github.com/palakijaz/hakunana-matata-fragrance](https://github.com/palakijaz/hakunana-matata-fragrance)`, click **`+` > Create new file** in the root folder[cite: 4, 13].
-    *Verification:* The file editor opens on the `main` branch[cite: 13].
-  </Step>
-  <Step subtitle="GitHub editor" title="Name It LICENSE and Choose a Template">
-    Type `LICENSE` as the file name, then click the **Choose a license template** button that appears on the right side of the editor bar and select **MIT License**.
-    *Verification:* The MIT License text fills the editor with your name and the current year.
-  </Step>
-  <Step subtitle="GitHub & VS Code" title="Commit and Sync Locally">
-    Click **Commit changes... > Commit changes**, then run `git pull origin main` in your VS Code PowerShell terminal so your local folder gets `LICENSE`[cite: 10, 13].
-    *Verification:* `LICENSE` appears in both your GitHub repository file list and your VS Code Explorer sidebar[cite: 2, 13].
-  </Step>
-</Steps>
 
 ### Updated `README.md` With Links and License
 ```markdown
