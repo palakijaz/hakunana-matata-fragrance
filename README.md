@@ -1,7 +1,4 @@
 
-- **Repository:** https://github.com/palakijaz/hakunana-matata-fragrance
-- **Live Demo (GitHub Pages):** https://palakijaz.github.io/hakunana-matata-fragrance/
-  markdown
 # Hakunana Matata Fragrance
 
 Multi-page HTML and CSS fragrance storefront website built for a university project.
