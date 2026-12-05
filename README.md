@@ -22,5 +22,7 @@ Multi-page HTML and CSS fragrance storefront website built for a university proj
 1. Open the `Hakunana Matata Fragrance` folder in **VS Code**[cite: 2, 10].
 2. Open `index.html` (or any page inside `WebPages/`) using **Live Server** or a web browser[cite: 2, 9].
 
-## License
-This project is licensed under the MIT License — see the `LICENSE` file for details.
+## Group Members
+1. Palak Ijaz (26F-0712)
+2. Hamdan Jafar (26F-0695)
+3. Muhammad Ahmad (26F-0693)
